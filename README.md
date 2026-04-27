@@ -2,7 +2,8 @@
 
 A machine learning-based network intrusion detection system with an interactive Streamlit dashboard. This project analyzes network flows to classify traffic as benign or malicious across 8 different DDoS attack types.
 
-<img width="1450" height="816" alt="image" src="https://github.com/user-attachments/assets/5045fb0a-9fb9-442a-ae6e-2e8f3fe8b662" />
+<img width="1450" height="682" alt="WhatsApp Image 2026-04-27 at 8 24 16 PM" src="https://github.com/user-attachments/assets/0076a468-617a-4df7-b730-d7535f29ef47" />
+
 
 
 ##  Model Performance & Metrics
